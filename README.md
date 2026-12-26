@@ -7,7 +7,7 @@ Ring size, glove size and match settings for **Glove Up!** on Windows. Originall
 - **Ring Size** and **Glove Size** in Local Versus match settings and on the Skirmish matchup screen. Each mode remembers its own choices.
 - Extra round count and round length options, up to 12 rounds.
 
-It works by itself or with [Blood & Damage Overhaul](https://github.com/dolphszn/GloveUp-Blood-Damage-Overhaul) v2.3.1. With the Overhaul installed, its Bare Knuckle row shows up in both menus.
+It works by itself or with [Blood & Damage Overhaul](https://github.com/dolphszn/GloveUp-Blood-Damage-Overhaul) v2.3.2. With the Overhaul installed, its Bare Knuckle row shows up in both menus.
 
 ## Install
 
